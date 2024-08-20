@@ -1,0 +1,52 @@
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+airflow/airflow.cfg
+**/secrets.toml
+
+# Données et artefacts générés
+data/
+logs/
+*.joblib
+*.pkl
+*.pickle
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Python et tests
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.venv/
+venv/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Documents annexes non publiés
+DECISIONS.md
+DESIGN.md
+docs/
+
+# Dossiers techniques locaux
+.github/
+
+# Éditeurs et systèmes
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

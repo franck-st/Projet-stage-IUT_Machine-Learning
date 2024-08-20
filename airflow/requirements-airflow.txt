@@ -1,0 +1,2 @@
+# Provider aligné sur les contraintes Airflow 2.9.2 / Python 3.11.
+apache-airflow-providers-postgres==5.11.1

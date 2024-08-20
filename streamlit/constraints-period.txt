@@ -1,0 +1,11 @@
+# Dépendances transitives absentes des contraintes Airflow.
+# Dates PyPI : altair 2024-03-30, pydeck 2024-05-10, pympler 2021-12-22.
+# toml 2020-11-01, toolz 2024-01-24, watchdog 2024-05-23.
+# Pillow 2024-04-01. typing-extensions 4.12.1 vient des contraintes Airflow (2024-06-01).
+altair==5.3.0
+pydeck==0.9.1
+pympler==1.0.1
+toml==0.10.2
+toolz==0.12.1
+watchdog==4.0.1
+Pillow==10.3.0
